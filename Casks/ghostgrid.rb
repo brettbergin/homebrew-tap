@@ -1,6 +1,6 @@
 cask "ghostgrid" do
-  version "0.3.6"
-  sha256 "47c6881e67c9961f4388f1ed1b2c8f7561c6e60205fbae1a75d5ac3730313dac"
+  version "0.3.7"
+  sha256 "69f869f0a9222894f4f1d883ac25f21e34d8d090a89b8bdcb4c31776efc1b322"
 
   url "https://github.com/brettbergin/ghostgrid/releases/download/v#{version}/ghostgrid-#{version}.dmg"
   name "ghostgrid"
